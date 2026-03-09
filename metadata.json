@@ -1,0 +1,5 @@
+{
+  "name": "VulnTrack & Dependency Graph",
+  "description": "Centralized vulnerability management and microservice dependency visualization for impact analysis.",
+  "requestFramePermissions": []
+}
